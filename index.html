@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Prasad Gaikawada — Portfolio Directory</title>
+  <meta name="description" content="Directory of Prasad Gaikawada developer portfolios: Classic Web (01), Terminal CLI (02), and 3D WebGL Curated Showcase (03)." />
+  <style>
+    :root {
+      --bg: #0e1013;
+      --card: #14171c;
+      --border: rgba(242, 241, 237, 0.12);
+      --hover: rgba(229, 154, 60, 0.55);
+      --text: #f2f1ed;
+      --muted: #98a0ae;
+      --accent: #f0ad54;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top center, rgba(229, 154, 60, 0.08), transparent 55%), var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    main { width: 100%; max-width: 780px; }
+    .eyebrow {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.35rem); font-weight: 700; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin-top: 8px; line-height: 1.5; font-size: 15px; }
+    .grid { display: grid; gap: 16px; margin-top: 28px; }
+    a.card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 150ms ease, transform 150ms ease;
+    }
+    a.card:hover { border-color: var(--hover); transform: translateY(-2px); }
+    .num { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--accent); }
+    .title { font-size: 18px; font-weight: 600; margin-top: 3px; }
+    .desc { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    .route { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--muted); white-space: nowrap; }
+    @media (max-width: 560px) {
+      a.card { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">prasad.gaikawada // directory</p>
+    <h1>Developer Portfolios</h1>
+    <p class="sub">Select a portfolio edition below or open directly via <code>/portfolio/1</code>, <code>/portfolio/2</code>, or <code>/portfolio/3</code>.</p>
+
+    <div class="grid">
+      <a class="card" href="./1/">
+        <div>
+          <span class="num">01 · MAIN PORTFOLIO</span>
+          <div class="title">Prasad Portfolio</div>
+          <p class="desc">Primary developer portfolio edition hosted at /prasad-portfolio/.</p>
+        </div>
+        <span class="route">/portfolio/1 →</span>
+      </a>
+
+      <a class="card" href="./2/">
+        <div>
+          <span class="num">02 · CLI EDITION</span>
+          <div class="title">Terminal Portfolio</div>
+          <p class="desc">Interactive command-line developer portfolio hosted at /terminal-portfolio/.</p>
+        </div>
+        <span class="route">/portfolio/2 →</span>
+      </a>
+
+      <a class="card" href="./3/">
+        <div>
+          <span class="num">03 · 3D WEBGL EDITION</span>
+          <div class="title">Updated 3D Showcase</div>
+          <p class="desc">Curated engineering portfolio with interactive Three.js core hosted at /updated-porfolio/.</p>
+        </div>
+        <span class="route">/portfolio/3 →</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

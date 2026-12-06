@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prasad Gaikawada — Portfolios</title>
+  <script>
+    (function () {
+      var seg = location.pathname.replace(/^\/portfolio\/?/, '').replace(/\/+$/, '');
+      var map = {
+        '1': 'https://gaikawadaprasad.github.io/prasad-portfolio/',
+        '2': 'https://gaikawadaprasad.github.io/terminal-portfolio/',
+        '3': 'https://gaikawadaprasad.github.io/updated-porfolio/'
+      };
+      if (map[seg]) {
+        location.replace(map[seg]);
+      } else {
+        location.replace('https://gaikawadaprasad.github.io/portfolio/');
+      }
+    })();
+  </script>
+</head>
+<body style="background:#0e1013;color:#f2f1ed;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;">
+  <p>Redirecting… <a style="color:#f0ad54" href="https://gaikawadaprasad.github.io/portfolio/">Open Portfolio Hub</a></p>
+</body>
+</html>
